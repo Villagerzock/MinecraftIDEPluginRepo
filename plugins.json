@@ -3,18 +3,18 @@
     "name": "Test",
     "description": "Eine Description",
     "iconUrl": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png",
-    "downloadUrl": "https://eindownload.com"
+    "downloadUrl": "https://cdn.modrinth.com/data/P7dR8mSH/versions/CF23l2iP/fabric-api-0.133.4%2B1.21.8.jar"
   },
   {
     "name": "Super Tool",
     "description": "Hilft bei allem Möglichen",
     "iconUrl": "https://cdn.modrinth.com/data/AANobbMI/295862f4724dc3f78df3447ad6072b2dcd3ef0c9_96.webp",
-    "downloadUrl": "https://example.com/super.zip"
+    "downloadUrl": "https://cdn.modrinth.com/data/AANobbMI/versions/ND4ROcMQ/sodium-fabric-0.6.13%2Bmc1.21.6.jar"
   },
   {
     "name": "Mega App",
     "description": "Mega gute App",
     "iconUrl": "https://cdn.modrinth.com/data/9s6osm5g/ed8a2316cbb6f4fc5f510e8e13a59a85cbbbff4d_96.webp",
-    "downloadUrl": "https://example.com/mega.apk"
+    "downloadUrl": "https://cdn.modrinth.com/data/9s6osm5g/versions/cz0b1j8R/cloth-config-19.0.147-fabric.jar"
   }
 ]
