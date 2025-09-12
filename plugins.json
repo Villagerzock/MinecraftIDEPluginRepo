@@ -1,3 +1,20 @@
 [
-  
+  {
+    "name": "Test",
+    "description": "Eine Description",
+    "iconUrl": "https://einicon.com",
+    "downloadUrl": "https://eindownload.com"
+  },
+  {
+    "name": "Super Tool",
+    "description": "Hilft bei allem Möglichen",
+    "iconUrl": "https://example.com/super.png",
+    "downloadUrl": "https://example.com/super.zip"
+  },
+  {
+    "name": "Mega App",
+    "description": "Mega gute App",
+    "iconUrl": "https://example.com/mega.png",
+    "downloadUrl": "https://example.com/mega.apk"
+  }
 ]
